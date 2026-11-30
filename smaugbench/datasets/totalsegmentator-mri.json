@@ -63,224 +63,2468 @@
     "VALIDATION": [],
     "TESTING": [
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0216/anat/sub-0216_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0216/anat/sub-0216_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0564/anat/sub-0564_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0564/anat/sub-0564_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0342/anat/sub-0342_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0342/anat/sub-0342_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0268/anat/sub-0268_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0268/anat/sub-0268_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0027/anat/sub-0027_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0027/anat/sub-0027_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0077/anat/sub-0077_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0077/anat/sub-0077_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0592/anat/sub-0592_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0592/anat/sub-0592_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0539/anat/sub-0539_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0539/anat/sub-0539_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0580/anat/sub-0580_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0580/anat/sub-0580_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0500/anat/sub-0500_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0500/anat/sub-0500_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0287/anat/sub-0287_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0287/anat/sub-0287_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0424/anat/sub-0424_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0424/anat/sub-0424_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0501/anat/sub-0501_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0501/anat/sub-0501_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0117/anat/sub-0117_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0117/anat/sub-0117_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0031/anat/sub-0031_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0031/anat/sub-0031_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0417/anat/sub-0417_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0417/anat/sub-0417_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0545/anat/sub-0545_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0545/anat/sub-0545_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0215/anat/sub-0215_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0215/anat/sub-0215_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0309/anat/sub-0309_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0309/anat/sub-0309_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0113/anat/sub-0113_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0113/anat/sub-0113_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0327/anat/sub-0327_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0327/anat/sub-0327_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0354/anat/sub-0354_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0354/anat/sub-0354_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0537/anat/sub-0537_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0537/anat/sub-0537_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0231/anat/sub-0231_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0231/anat/sub-0231_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0515/anat/sub-0515_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0515/anat/sub-0515_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0507/anat/sub-0507_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0507/anat/sub-0507_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0114/anat/sub-0114_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0114/anat/sub-0114_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0471/anat/sub-0471_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0471/anat/sub-0471_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0145/anat/sub-0145_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0145/anat/sub-0145_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0089/anat/sub-0089_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0089/anat/sub-0089_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0459/anat/sub-0459_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0459/anat/sub-0459_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0576/anat/sub-0576_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0576/anat/sub-0576_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0395/anat/sub-0395_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0395/anat/sub-0395_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0041/anat/sub-0041_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0041/anat/sub-0041_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0505/anat/sub-0505_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0505/anat/sub-0505_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0069/anat/sub-0069_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0069/anat/sub-0069_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0078/anat/sub-0078_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0078/anat/sub-0078_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0468/anat/sub-0468_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0468/anat/sub-0468_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0316/anat/sub-0316_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0316/anat/sub-0316_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0004/anat/sub-0004_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0004/anat/sub-0004_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0284/anat/sub-0284_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0284/anat/sub-0284_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0205/anat/sub-0205_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0205/anat/sub-0205_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0323/anat/sub-0323_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0323/anat/sub-0323_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0322/anat/sub-0322_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0322/anat/sub-0322_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0143/anat/sub-0143_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0143/anat/sub-0143_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0179/anat/sub-0179_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0179/anat/sub-0179_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0523/anat/sub-0523_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0523/anat/sub-0523_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0133/anat/sub-0133_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0133/anat/sub-0133_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0024/anat/sub-0024_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0024/anat/sub-0024_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0299/anat/sub-0299_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0299/anat/sub-0299_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0614/anat/sub-0614_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0614/anat/sub-0614_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0071/anat/sub-0071_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0071/anat/sub-0071_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0385/anat/sub-0385_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0385/anat/sub-0385_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0488/anat/sub-0488_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0488/anat/sub-0488_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0594/anat/sub-0594_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0594/anat/sub-0594_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0270/anat/sub-0270_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0270/anat/sub-0270_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0187/anat/sub-0187_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0187/anat/sub-0187_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0376/anat/sub-0376_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0376/anat/sub-0376_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0372/anat/sub-0372_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0372/anat/sub-0372_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0079/anat/sub-0079_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0079/anat/sub-0079_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0462/anat/sub-0462_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0462/anat/sub-0462_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0091/anat/sub-0091_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0091/anat/sub-0091_MR_label-body_dseg.nii.gz"
         },
         {
             "IMAGE": "fullbody-totalsegmentator-mri/sub-0348/anat/sub-0348_MR.nii.gz",
             "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0348/anat/sub-0348_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0105/anat/sub-0105_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0105/anat/sub-0105_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0154/anat/sub-0154_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0154/anat/sub-0154_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0414/anat/sub-0414_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0414/anat/sub-0414_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0477/anat/sub-0477_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0477/anat/sub-0477_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0100/anat/sub-0100_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0100/anat/sub-0100_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0305/anat/sub-0305_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0305/anat/sub-0305_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0015/anat/sub-0015_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0015/anat/sub-0015_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0087/anat/sub-0087_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0087/anat/sub-0087_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0038/anat/sub-0038_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0038/anat/sub-0038_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0095/anat/sub-0095_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0095/anat/sub-0095_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0286/anat/sub-0286_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0286/anat/sub-0286_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0375/anat/sub-0375_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0375/anat/sub-0375_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0293/anat/sub-0293_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0293/anat/sub-0293_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0550/anat/sub-0550_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0550/anat/sub-0550_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0175/anat/sub-0175_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0175/anat/sub-0175_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0583/anat/sub-0583_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0583/anat/sub-0583_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0355/anat/sub-0355_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0355/anat/sub-0355_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0012/anat/sub-0012_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0012/anat/sub-0012_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0142/anat/sub-0142_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0142/anat/sub-0142_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0474/anat/sub-0474_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0474/anat/sub-0474_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0480/anat/sub-0480_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0480/anat/sub-0480_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0572/anat/sub-0572_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0572/anat/sub-0572_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0197/anat/sub-0197_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0197/anat/sub-0197_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0072/anat/sub-0072_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0072/anat/sub-0072_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0134/anat/sub-0134_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0134/anat/sub-0134_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0393/anat/sub-0393_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0393/anat/sub-0393_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0063/anat/sub-0063_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0063/anat/sub-0063_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0502/anat/sub-0502_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0502/anat/sub-0502_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0099/anat/sub-0099_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0099/anat/sub-0099_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0131/anat/sub-0131_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0131/anat/sub-0131_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0350/anat/sub-0350_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0350/anat/sub-0350_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0584/anat/sub-0584_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0584/anat/sub-0584_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0107/anat/sub-0107_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0107/anat/sub-0107_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0336/anat/sub-0336_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0336/anat/sub-0336_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0606/anat/sub-0606_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0606/anat/sub-0606_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0243/anat/sub-0243_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0243/anat/sub-0243_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0054/anat/sub-0054_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0054/anat/sub-0054_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0567/anat/sub-0567_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0567/anat/sub-0567_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0144/anat/sub-0144_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0144/anat/sub-0144_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0285/anat/sub-0285_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0285/anat/sub-0285_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0479/anat/sub-0479_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0479/anat/sub-0479_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0276/anat/sub-0276_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0276/anat/sub-0276_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0321/anat/sub-0321_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0321/anat/sub-0321_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0517/anat/sub-0517_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0517/anat/sub-0517_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0195/anat/sub-0195_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0195/anat/sub-0195_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0331/anat/sub-0331_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0331/anat/sub-0331_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0531/anat/sub-0531_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0531/anat/sub-0531_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0605/anat/sub-0605_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0605/anat/sub-0605_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0145/anat/sub-0145_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0145/anat/sub-0145_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0070/anat/sub-0070_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0070/anat/sub-0070_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0510/anat/sub-0510_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0510/anat/sub-0510_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0493/anat/sub-0493_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0493/anat/sub-0493_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0416/anat/sub-0416_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0416/anat/sub-0416_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0037/anat/sub-0037_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0037/anat/sub-0037_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0058/anat/sub-0058_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0058/anat/sub-0058_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0310/anat/sub-0310_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0310/anat/sub-0310_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0544/anat/sub-0544_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0544/anat/sub-0544_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0420/anat/sub-0420_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0420/anat/sub-0420_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0453/anat/sub-0453_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0453/anat/sub-0453_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0147/anat/sub-0147_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0147/anat/sub-0147_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0466/anat/sub-0466_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0466/anat/sub-0466_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0400/anat/sub-0400_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0400/anat/sub-0400_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0132/anat/sub-0132_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0132/anat/sub-0132_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0052/anat/sub-0052_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0052/anat/sub-0052_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0262/anat/sub-0262_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0262/anat/sub-0262_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0024/anat/sub-0024_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0024/anat/sub-0024_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0162/anat/sub-0162_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0162/anat/sub-0162_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0308/anat/sub-0308_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0308/anat/sub-0308_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0014/anat/sub-0014_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0014/anat/sub-0014_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0412/anat/sub-0412_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0412/anat/sub-0412_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0116/anat/sub-0116_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0116/anat/sub-0116_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0302/anat/sub-0302_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0302/anat/sub-0302_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0612/anat/sub-0612_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0612/anat/sub-0612_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0370/anat/sub-0370_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0370/anat/sub-0370_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0604/anat/sub-0604_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0604/anat/sub-0604_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0137/anat/sub-0137_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0137/anat/sub-0137_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0553/anat/sub-0553_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0553/anat/sub-0553_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0459/anat/sub-0459_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0459/anat/sub-0459_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0515/anat/sub-0515_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0515/anat/sub-0515_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0050/anat/sub-0050_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0050/anat/sub-0050_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0204/anat/sub-0204_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0204/anat/sub-0204_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0579/anat/sub-0579_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0579/anat/sub-0579_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0166/anat/sub-0166_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0166/anat/sub-0166_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0040/anat/sub-0040_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0040/anat/sub-0040_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0183/anat/sub-0183_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0183/anat/sub-0183_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0313/anat/sub-0313_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0313/anat/sub-0313_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0518/anat/sub-0518_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0518/anat/sub-0518_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0045/anat/sub-0045_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0045/anat/sub-0045_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0323/anat/sub-0323_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0323/anat/sub-0323_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0410/anat/sub-0410_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0410/anat/sub-0410_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0610/anat/sub-0610_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0610/anat/sub-0610_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0295/anat/sub-0295_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0295/anat/sub-0295_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0351/anat/sub-0351_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0351/anat/sub-0351_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0339/anat/sub-0339_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0339/anat/sub-0339_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0565/anat/sub-0565_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0565/anat/sub-0565_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0592/anat/sub-0592_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0592/anat/sub-0592_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0446/anat/sub-0446_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0446/anat/sub-0446_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0373/anat/sub-0373_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0373/anat/sub-0373_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0251/anat/sub-0251_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0251/anat/sub-0251_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0561/anat/sub-0561_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0561/anat/sub-0561_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0227/anat/sub-0227_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0227/anat/sub-0227_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0588/anat/sub-0588_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0588/anat/sub-0588_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0139/anat/sub-0139_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0139/anat/sub-0139_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0167/anat/sub-0167_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0167/anat/sub-0167_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0196/anat/sub-0196_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0196/anat/sub-0196_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0298/anat/sub-0298_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0298/anat/sub-0298_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0126/anat/sub-0126_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0126/anat/sub-0126_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0558/anat/sub-0558_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0558/anat/sub-0558_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0324/anat/sub-0324_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0324/anat/sub-0324_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0429/anat/sub-0429_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0429/anat/sub-0429_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0363/anat/sub-0363_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0363/anat/sub-0363_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0026/anat/sub-0026_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0026/anat/sub-0026_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0475/anat/sub-0475_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0475/anat/sub-0475_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0022/anat/sub-0022_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0022/anat/sub-0022_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0314/anat/sub-0314_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0314/anat/sub-0314_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0259/anat/sub-0259_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0259/anat/sub-0259_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0140/anat/sub-0140_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0140/anat/sub-0140_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0036/anat/sub-0036_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0036/anat/sub-0036_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0597/anat/sub-0597_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0597/anat/sub-0597_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0492/anat/sub-0492_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0492/anat/sub-0492_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0609/anat/sub-0609_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0609/anat/sub-0609_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0029/anat/sub-0029_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0029/anat/sub-0029_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0007/anat/sub-0007_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0007/anat/sub-0007_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0501/anat/sub-0501_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0501/anat/sub-0501_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0177/anat/sub-0177_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0177/anat/sub-0177_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0487/anat/sub-0487_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0487/anat/sub-0487_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0190/anat/sub-0190_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0190/anat/sub-0190_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0232/anat/sub-0232_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0232/anat/sub-0232_MR_label-body_dseg.nii.gz"
         },
         {
             "IMAGE": "fullbody-totalsegmentator-mri/sub-0042/anat/sub-0042_MR.nii.gz",
             "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0042/anat/sub-0042_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0525/anat/sub-0525_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0525/anat/sub-0525_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0528/anat/sub-0528_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0528/anat/sub-0528_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0002/anat/sub-0002_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0002/anat/sub-0002_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0182/anat/sub-0182_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0182/anat/sub-0182_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0447/anat/sub-0447_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0447/anat/sub-0447_MR_label-body_dseg.nii.gz"
-        },
-        {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0367/anat/sub-0367_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0367/anat/sub-0367_MR_label-body_dseg.nii.gz"
-        },
-        {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0280/anat/sub-0280_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0280/anat/sub-0280_MR_label-body_dseg.nii.gz"
-        },
-        {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0056/anat/sub-0056_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0056/anat/sub-0056_MR_label-body_dseg.nii.gz"
-        },
-        {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0615/anat/sub-0615_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0615/anat/sub-0615_MR_label-body_dseg.nii.gz"
-        },
-        {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0547/anat/sub-0547_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0547/anat/sub-0547_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0221/anat/sub-0221_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0221/anat/sub-0221_MR_label-body_dseg.nii.gz"
         },
         {
             "IMAGE": "fullbody-totalsegmentator-mri/sub-0458/anat/sub-0458_MR.nii.gz",
             "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0458/anat/sub-0458_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0150/anat/sub-0150_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0150/anat/sub-0150_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0615/anat/sub-0615_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0615/anat/sub-0615_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0016/anat/sub-0016_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0016/anat/sub-0016_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0455/anat/sub-0455_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0455/anat/sub-0455_MR_label-body_dseg.nii.gz"
         },
         {
-            "IMAGE": "fullbody-totalsegmentator-mri/sub-0397/anat/sub-0397_MR.nii.gz",
-            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0397/anat/sub-0397_MR_label-body_dseg.nii.gz"
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0009/anat/sub-0009_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0009/anat/sub-0009_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0274/anat/sub-0274_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0274/anat/sub-0274_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0582/anat/sub-0582_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0582/anat/sub-0582_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0249/anat/sub-0249_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0249/anat/sub-0249_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0522/anat/sub-0522_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0522/anat/sub-0522_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0312/anat/sub-0312_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0312/anat/sub-0312_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0472/anat/sub-0472_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0472/anat/sub-0472_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0443/anat/sub-0443_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0443/anat/sub-0443_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0570/anat/sub-0570_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0570/anat/sub-0570_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0590/anat/sub-0590_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0590/anat/sub-0590_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0506/anat/sub-0506_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0506/anat/sub-0506_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0003/anat/sub-0003_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0003/anat/sub-0003_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0173/anat/sub-0173_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0173/anat/sub-0173_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0349/anat/sub-0349_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0349/anat/sub-0349_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0347/anat/sub-0347_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0347/anat/sub-0347_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0585/anat/sub-0585_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0585/anat/sub-0585_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0263/anat/sub-0263_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0263/anat/sub-0263_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0236/anat/sub-0236_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0236/anat/sub-0236_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0228/anat/sub-0228_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0228/anat/sub-0228_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0444/anat/sub-0444_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0444/anat/sub-0444_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0061/anat/sub-0061_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0061/anat/sub-0061_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0581/anat/sub-0581_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0581/anat/sub-0581_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0378/anat/sub-0378_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0378/anat/sub-0378_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0498/anat/sub-0498_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0498/anat/sub-0498_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0010/anat/sub-0010_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0010/anat/sub-0010_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0165/anat/sub-0165_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0165/anat/sub-0165_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0440/anat/sub-0440_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0440/anat/sub-0440_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0594/anat/sub-0594_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0594/anat/sub-0594_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0491/anat/sub-0491_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0491/anat/sub-0491_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0106/anat/sub-0106_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0106/anat/sub-0106_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0430/anat/sub-0430_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0430/anat/sub-0430_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0143/anat/sub-0143_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0143/anat/sub-0143_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0023/anat/sub-0023_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0023/anat/sub-0023_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0432/anat/sub-0432_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0432/anat/sub-0432_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0128/anat/sub-0128_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0128/anat/sub-0128_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0470/anat/sub-0470_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0470/anat/sub-0470_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0172/anat/sub-0172_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0172/anat/sub-0172_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0046/anat/sub-0046_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0046/anat/sub-0046_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0540/anat/sub-0540_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0540/anat/sub-0540_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0526/anat/sub-0526_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0526/anat/sub-0526_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0353/anat/sub-0353_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0353/anat/sub-0353_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0342/anat/sub-0342_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0342/anat/sub-0342_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0282/anat/sub-0282_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0282/anat/sub-0282_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0192/anat/sub-0192_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0192/anat/sub-0192_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0188/anat/sub-0188_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0188/anat/sub-0188_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0337/anat/sub-0337_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0337/anat/sub-0337_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0234/anat/sub-0234_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0234/anat/sub-0234_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0229/anat/sub-0229_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0229/anat/sub-0229_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0478/anat/sub-0478_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0478/anat/sub-0478_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0335/anat/sub-0335_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0335/anat/sub-0335_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0333/anat/sub-0333_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0333/anat/sub-0333_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0269/anat/sub-0269_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0269/anat/sub-0269_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0390/anat/sub-0390_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0390/anat/sub-0390_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0542/anat/sub-0542_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0542/anat/sub-0542_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0362/anat/sub-0362_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0362/anat/sub-0362_MR_label-body_dseg.nii.gz"
         },
         {
             "IMAGE": "fullbody-totalsegmentator-mri/sub-0398/anat/sub-0398_MR.nii.gz",
             "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0398/anat/sub-0398_MR_label-body_dseg.nii.gz"
         },
         {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0189/anat/sub-0189_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0189/anat/sub-0189_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0083/anat/sub-0083_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0083/anat/sub-0083_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0423/anat/sub-0423_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0423/anat/sub-0423_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0123/anat/sub-0123_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0123/anat/sub-0123_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0125/anat/sub-0125_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0125/anat/sub-0125_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0598/anat/sub-0598_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0598/anat/sub-0598_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0142/anat/sub-0142_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0142/anat/sub-0142_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0560/anat/sub-0560_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0560/anat/sub-0560_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0534/anat/sub-0534_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0534/anat/sub-0534_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0309/anat/sub-0309_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0309/anat/sub-0309_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0164/anat/sub-0164_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0164/anat/sub-0164_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0356/anat/sub-0356_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0356/anat/sub-0356_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0413/anat/sub-0413_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0413/anat/sub-0413_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0225/anat/sub-0225_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0225/anat/sub-0225_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0551/anat/sub-0551_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0551/anat/sub-0551_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0532/anat/sub-0532_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0532/anat/sub-0532_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0264/anat/sub-0264_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0264/anat/sub-0264_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0573/anat/sub-0573_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0573/anat/sub-0573_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0148/anat/sub-0148_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0148/anat/sub-0148_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0048/anat/sub-0048_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0048/anat/sub-0048_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0504/anat/sub-0504_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0504/anat/sub-0504_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0586/anat/sub-0586_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0586/anat/sub-0586_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0235/anat/sub-0235_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0235/anat/sub-0235_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0316/anat/sub-0316_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0316/anat/sub-0316_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0170/anat/sub-0170_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0170/anat/sub-0170_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0568/anat/sub-0568_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0568/anat/sub-0568_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0435/anat/sub-0435_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0435/anat/sub-0435_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0005/anat/sub-0005_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0005/anat/sub-0005_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0463/anat/sub-0463_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0463/anat/sub-0463_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0326/anat/sub-0326_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0326/anat/sub-0326_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0367/anat/sub-0367_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0367/anat/sub-0367_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0062/anat/sub-0062_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0062/anat/sub-0062_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0485/anat/sub-0485_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0485/anat/sub-0485_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0338/anat/sub-0338_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0338/anat/sub-0338_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0360/anat/sub-0360_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0360/anat/sub-0360_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0174/anat/sub-0174_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0174/anat/sub-0174_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0368/anat/sub-0368_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0368/anat/sub-0368_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0382/anat/sub-0382_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0382/anat/sub-0382_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0408/anat/sub-0408_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0408/anat/sub-0408_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0194/anat/sub-0194_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0194/anat/sub-0194_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0056/anat/sub-0056_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0056/anat/sub-0056_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0494/anat/sub-0494_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0494/anat/sub-0494_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0161/anat/sub-0161_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0161/anat/sub-0161_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0277/anat/sub-0277_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0277/anat/sub-0277_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0404/anat/sub-0404_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0404/anat/sub-0404_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0439/anat/sub-0439_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0439/anat/sub-0439_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0397/anat/sub-0397_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0397/anat/sub-0397_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0108/anat/sub-0108_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0108/anat/sub-0108_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0119/anat/sub-0119_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0119/anat/sub-0119_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0103/anat/sub-0103_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0103/anat/sub-0103_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0068/anat/sub-0068_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0068/anat/sub-0068_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0185/anat/sub-0185_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0185/anat/sub-0185_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0608/anat/sub-0608_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0608/anat/sub-0608_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0438/anat/sub-0438_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0438/anat/sub-0438_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0600/anat/sub-0600_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0600/anat/sub-0600_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0110/anat/sub-0110_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0110/anat/sub-0110_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0155/anat/sub-0155_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0155/anat/sub-0155_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0602/anat/sub-0602_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0602/anat/sub-0602_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0450/anat/sub-0450_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0450/anat/sub-0450_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0294/anat/sub-0294_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0294/anat/sub-0294_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0418/anat/sub-0418_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0418/anat/sub-0418_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0275/anat/sub-0275_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0275/anat/sub-0275_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0008/anat/sub-0008_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0008/anat/sub-0008_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0013/anat/sub-0013_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0013/anat/sub-0013_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0027/anat/sub-0027_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0027/anat/sub-0027_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0160/anat/sub-0160_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0160/anat/sub-0160_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0114/anat/sub-0114_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0114/anat/sub-0114_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0016/anat/sub-0016_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0016/anat/sub-0016_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0454/anat/sub-0454_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0454/anat/sub-0454_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0118/anat/sub-0118_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0118/anat/sub-0118_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0051/anat/sub-0051_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0051/anat/sub-0051_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0233/anat/sub-0233_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0233/anat/sub-0233_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0385/anat/sub-0385_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0385/anat/sub-0385_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0406/anat/sub-0406_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0406/anat/sub-0406_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0152/anat/sub-0152_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0152/anat/sub-0152_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0447/anat/sub-0447_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0447/anat/sub-0447_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0593/anat/sub-0593_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0593/anat/sub-0593_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0230/anat/sub-0230_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0230/anat/sub-0230_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0141/anat/sub-0141_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0141/anat/sub-0141_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0480/anat/sub-0480_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0480/anat/sub-0480_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0529/anat/sub-0529_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0529/anat/sub-0529_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0098/anat/sub-0098_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0098/anat/sub-0098_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0546/anat/sub-0546_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0546/anat/sub-0546_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0256/anat/sub-0256_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0256/anat/sub-0256_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0320/anat/sub-0320_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0320/anat/sub-0320_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0433/anat/sub-0433_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0433/anat/sub-0433_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0577/anat/sub-0577_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0577/anat/sub-0577_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0044/anat/sub-0044_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0044/anat/sub-0044_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0452/anat/sub-0452_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0452/anat/sub-0452_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0374/anat/sub-0374_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0374/anat/sub-0374_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0434/anat/sub-0434_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0434/anat/sub-0434_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0297/anat/sub-0297_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0297/anat/sub-0297_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0352/anat/sub-0352_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0352/anat/sub-0352_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0431/anat/sub-0431_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0431/anat/sub-0431_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0535/anat/sub-0535_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0535/anat/sub-0535_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0081/anat/sub-0081_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0081/anat/sub-0081_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0332/anat/sub-0332_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0332/anat/sub-0332_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0503/anat/sub-0503_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0503/anat/sub-0503_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0422/anat/sub-0422_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0422/anat/sub-0422_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0086/anat/sub-0086_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0086/anat/sub-0086_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0505/anat/sub-0505_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0505/anat/sub-0505_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0516/anat/sub-0516_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0516/anat/sub-0516_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0065/anat/sub-0065_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0065/anat/sub-0065_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0284/anat/sub-0284_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0284/anat/sub-0284_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0334/anat/sub-0334_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0334/anat/sub-0334_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0361/anat/sub-0361_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0361/anat/sub-0361_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0396/anat/sub-0396_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0396/anat/sub-0396_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0184/anat/sub-0184_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0184/anat/sub-0184_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0595/anat/sub-0595_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0595/anat/sub-0595_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0304/anat/sub-0304_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0304/anat/sub-0304_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0489/anat/sub-0489_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0489/anat/sub-0489_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0210/anat/sub-0210_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0210/anat/sub-0210_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0157/anat/sub-0157_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0157/anat/sub-0157_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0224/anat/sub-0224_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0224/anat/sub-0224_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0377/anat/sub-0377_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0377/anat/sub-0377_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0587/anat/sub-0587_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0587/anat/sub-0587_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0357/anat/sub-0357_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0357/anat/sub-0357_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0043/anat/sub-0043_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0043/anat/sub-0043_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0017/anat/sub-0017_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0017/anat/sub-0017_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0097/anat/sub-0097_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0097/anat/sub-0097_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0460/anat/sub-0460_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0460/anat/sub-0460_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0066/anat/sub-0066_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0066/anat/sub-0066_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0301/anat/sub-0301_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0301/anat/sub-0301_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0032/anat/sub-0032_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0032/anat/sub-0032_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0096/anat/sub-0096_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0096/anat/sub-0096_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0180/anat/sub-0180_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0180/anat/sub-0180_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0548/anat/sub-0548_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0548/anat/sub-0548_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0039/anat/sub-0039_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0039/anat/sub-0039_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0273/anat/sub-0273_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0273/anat/sub-0273_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0015/anat/sub-0015_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0015/anat/sub-0015_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0436/anat/sub-0436_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0436/anat/sub-0436_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0469/anat/sub-0469_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0469/anat/sub-0469_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0094/anat/sub-0094_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0094/anat/sub-0094_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0030/anat/sub-0030_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0030/anat/sub-0030_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0613/anat/sub-0613_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0613/anat/sub-0613_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0364/anat/sub-0364_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0364/anat/sub-0364_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0176/anat/sub-0176_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0176/anat/sub-0176_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0365/anat/sub-0365_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0365/anat/sub-0365_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0266/anat/sub-0266_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0266/anat/sub-0266_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0100/anat/sub-0100_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0100/anat/sub-0100_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0286/anat/sub-0286_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0286/anat/sub-0286_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0574/anat/sub-0574_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0574/anat/sub-0574_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0591/anat/sub-0591_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0591/anat/sub-0591_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0464/anat/sub-0464_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0464/anat/sub-0464_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0318/anat/sub-0318_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0318/anat/sub-0318_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0289/anat/sub-0289_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0289/anat/sub-0289_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0019/anat/sub-0019_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0019/anat/sub-0019_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0530/anat/sub-0530_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0530/anat/sub-0530_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0524/anat/sub-0524_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0524/anat/sub-0524_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0614/anat/sub-0614_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0614/anat/sub-0614_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0571/anat/sub-0571_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0571/anat/sub-0571_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0216/anat/sub-0216_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0216/anat/sub-0216_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0191/anat/sub-0191_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0191/anat/sub-0191_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0186/anat/sub-0186_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0186/anat/sub-0186_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0149/anat/sub-0149_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0149/anat/sub-0149_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0075/anat/sub-0075_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0075/anat/sub-0075_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0219/anat/sub-0219_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0219/anat/sub-0219_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0395/anat/sub-0395_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0395/anat/sub-0395_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0317/anat/sub-0317_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0317/anat/sub-0317_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0291/anat/sub-0291_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0291/anat/sub-0291_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0607/anat/sub-0607_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0607/anat/sub-0607_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0482/anat/sub-0482_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0482/anat/sub-0482_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0153/anat/sub-0153_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0153/anat/sub-0153_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0213/anat/sub-0213_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0213/anat/sub-0213_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0476/anat/sub-0476_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0476/anat/sub-0476_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0028/anat/sub-0028_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0028/anat/sub-0028_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0566/anat/sub-0566_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0566/anat/sub-0566_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0059/anat/sub-0059_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0059/anat/sub-0059_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0405/anat/sub-0405_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0405/anat/sub-0405_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0267/anat/sub-0267_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0267/anat/sub-0267_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0359/anat/sub-0359_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0359/anat/sub-0359_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0549/anat/sub-0549_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0549/anat/sub-0549_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0105/anat/sub-0105_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0105/anat/sub-0105_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0203/anat/sub-0203_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0203/anat/sub-0203_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0563/anat/sub-0563_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0563/anat/sub-0563_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0311/anat/sub-0311_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0311/anat/sub-0311_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0537/anat/sub-0537_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0537/anat/sub-0537_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0245/anat/sub-0245_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0245/anat/sub-0245_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0073/anat/sub-0073_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0073/anat/sub-0073_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0101/anat/sub-0101_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0101/anat/sub-0101_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0425/anat/sub-0425_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0425/anat/sub-0425_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0260/anat/sub-0260_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0260/anat/sub-0260_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0085/anat/sub-0085_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0085/anat/sub-0085_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0292/anat/sub-0292_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0292/anat/sub-0292_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0496/anat/sub-0496_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0496/anat/sub-0496_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0109/anat/sub-0109_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0109/anat/sub-0109_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0490/anat/sub-0490_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0490/anat/sub-0490_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0427/anat/sub-0427_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0427/anat/sub-0427_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0559/anat/sub-0559_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0559/anat/sub-0559_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0265/anat/sub-0265_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0265/anat/sub-0265_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0146/anat/sub-0146_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0146/anat/sub-0146_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0391/anat/sub-0391_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0391/anat/sub-0391_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0240/anat/sub-0240_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0240/anat/sub-0240_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0057/anat/sub-0057_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0057/anat/sub-0057_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0508/anat/sub-0508_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0508/anat/sub-0508_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0461/anat/sub-0461_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0461/anat/sub-0461_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0006/anat/sub-0006_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0006/anat/sub-0006_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0272/anat/sub-0272_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0272/anat/sub-0272_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0358/anat/sub-0358_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0358/anat/sub-0358_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0497/anat/sub-0497_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0497/anat/sub-0497_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0212/anat/sub-0212_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0212/anat/sub-0212_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0261/anat/sub-0261_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0261/anat/sub-0261_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0163/anat/sub-0163_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0163/anat/sub-0163_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0525/anat/sub-0525_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0525/anat/sub-0525_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0303/anat/sub-0303_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0303/anat/sub-0303_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0330/anat/sub-0330_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0330/anat/sub-0330_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0601/anat/sub-0601_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0601/anat/sub-0601_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0238/anat/sub-0238_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0238/anat/sub-0238_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0512/anat/sub-0512_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0512/anat/sub-0512_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0223/anat/sub-0223_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0223/anat/sub-0223_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0001/anat/sub-0001_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0001/anat/sub-0001_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0088/anat/sub-0088_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0088/anat/sub-0088_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0288/anat/sub-0288_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0288/anat/sub-0288_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0168/anat/sub-0168_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0168/anat/sub-0168_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0527/anat/sub-0527_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0527/anat/sub-0527_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0078/anat/sub-0078_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0078/anat/sub-0078_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0076/anat/sub-0076_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0076/anat/sub-0076_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0080/anat/sub-0080_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0080/anat/sub-0080_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0557/anat/sub-0557_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0557/anat/sub-0557_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0380/anat/sub-0380_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0380/anat/sub-0380_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0300/anat/sub-0300_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0300/anat/sub-0300_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0411/anat/sub-0411_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0411/anat/sub-0411_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0020/anat/sub-0020_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0020/anat/sub-0020_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0523/anat/sub-0523_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0523/anat/sub-0523_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0394/anat/sub-0394_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0394/anat/sub-0394_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0306/anat/sub-0306_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0306/anat/sub-0306_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0402/anat/sub-0402_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0402/anat/sub-0402_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0121/anat/sub-0121_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0121/anat/sub-0121_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0346/anat/sub-0346_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0346/anat/sub-0346_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0384/anat/sub-0384_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0384/anat/sub-0384_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0074/anat/sub-0074_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0074/anat/sub-0074_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0409/anat/sub-0409_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0409/anat/sub-0409_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0178/anat/sub-0178_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0178/anat/sub-0178_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0511/anat/sub-0511_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0511/anat/sub-0511_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0519/anat/sub-0519_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0519/anat/sub-0519_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0547/anat/sub-0547_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0547/anat/sub-0547_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0340/anat/sub-0340_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0340/anat/sub-0340_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0038/anat/sub-0038_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0038/anat/sub-0038_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0035/anat/sub-0035_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0035/anat/sub-0035_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0208/anat/sub-0208_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0208/anat/sub-0208_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0421/anat/sub-0421_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0421/anat/sub-0421_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0344/anat/sub-0344_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0344/anat/sub-0344_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0254/anat/sub-0254_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0254/anat/sub-0254_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0442/anat/sub-0442_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0442/anat/sub-0442_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0255/anat/sub-0255_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0255/anat/sub-0255_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0136/anat/sub-0136_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0136/anat/sub-0136_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0426/anat/sub-0426_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0426/anat/sub-0426_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0381/anat/sub-0381_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0381/anat/sub-0381_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0181/anat/sub-0181_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0181/anat/sub-0181_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0552/anat/sub-0552_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0552/anat/sub-0552_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0495/anat/sub-0495_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0495/anat/sub-0495_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0580/anat/sub-0580_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0580/anat/sub-0580_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0250/anat/sub-0250_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0250/anat/sub-0250_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0093/anat/sub-0093_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0093/anat/sub-0093_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0355/anat/sub-0355_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0355/anat/sub-0355_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0457/anat/sub-0457_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0457/anat/sub-0457_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0389/anat/sub-0389_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0389/anat/sub-0389_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0281/anat/sub-0281_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0281/anat/sub-0281_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0575/anat/sub-0575_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0575/anat/sub-0575_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0401/anat/sub-0401_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0401/anat/sub-0401_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0031/anat/sub-0031_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0031/anat/sub-0031_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0449/anat/sub-0449_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0449/anat/sub-0449_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0369/anat/sub-0369_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0369/anat/sub-0369_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0011/anat/sub-0011_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0011/anat/sub-0011_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0200/anat/sub-0200_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0200/anat/sub-0200_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0545/anat/sub-0545_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0545/anat/sub-0545_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0115/anat/sub-0115_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0115/anat/sub-0115_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0130/anat/sub-0130_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0130/anat/sub-0130_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0209/anat/sub-0209_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0209/anat/sub-0209_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0407/anat/sub-0407_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0407/anat/sub-0407_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0171/anat/sub-0171_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0171/anat/sub-0171_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0578/anat/sub-0578_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0578/anat/sub-0578_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0247/anat/sub-0247_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0247/anat/sub-0247_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0327/anat/sub-0327_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0327/anat/sub-0327_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0399/anat/sub-0399_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0399/anat/sub-0399_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0102/anat/sub-0102_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0102/anat/sub-0102_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0403/anat/sub-0403_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0403/anat/sub-0403_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0315/anat/sub-0315_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0315/anat/sub-0315_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0120/anat/sub-0120_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0120/anat/sub-0120_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0222/anat/sub-0222_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0222/anat/sub-0222_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0611/anat/sub-0611_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0611/anat/sub-0611_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0253/anat/sub-0253_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0253/anat/sub-0253_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0257/anat/sub-0257_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0257/anat/sub-0257_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0343/anat/sub-0343_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0343/anat/sub-0343_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0092/anat/sub-0092_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0092/anat/sub-0092_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0122/anat/sub-0122_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0122/anat/sub-0122_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0278/anat/sub-0278_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0278/anat/sub-0278_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0392/anat/sub-0392_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0392/anat/sub-0392_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0499/anat/sub-0499_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0499/anat/sub-0499_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0021/anat/sub-0021_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0021/anat/sub-0021_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0217/anat/sub-0217_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0217/anat/sub-0217_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0514/anat/sub-0514_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0514/anat/sub-0514_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0441/anat/sub-0441_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0441/anat/sub-0441_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0252/anat/sub-0252_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0252/anat/sub-0252_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0104/anat/sub-0104_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0104/anat/sub-0104_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0419/anat/sub-0419_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0419/anat/sub-0419_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0280/anat/sub-0280_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0280/anat/sub-0280_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0437/anat/sub-0437_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0437/anat/sub-0437_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0386/anat/sub-0386_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0386/anat/sub-0386_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0465/anat/sub-0465_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0465/anat/sub-0465_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0201/anat/sub-0201_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0201/anat/sub-0201_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0387/anat/sub-0387_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0387/anat/sub-0387_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0244/anat/sub-0244_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0244/anat/sub-0244_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0562/anat/sub-0562_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0562/anat/sub-0562_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0428/anat/sub-0428_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0428/anat/sub-0428_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0456/anat/sub-0456_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0456/anat/sub-0456_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0248/anat/sub-0248_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0248/anat/sub-0248_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0202/anat/sub-0202_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0202/anat/sub-0202_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0451/anat/sub-0451_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0451/anat/sub-0451_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0603/anat/sub-0603_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0603/anat/sub-0603_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0371/anat/sub-0371_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0371/anat/sub-0371_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0151/anat/sub-0151_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0151/anat/sub-0151_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0237/anat/sub-0237_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0237/anat/sub-0237_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0569/anat/sub-0569_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0569/anat/sub-0569_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0293/anat/sub-0293_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0293/anat/sub-0293_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0053/anat/sub-0053_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0053/anat/sub-0053_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0214/anat/sub-0214_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0214/anat/sub-0214_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0481/anat/sub-0481_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0481/anat/sub-0481_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0379/anat/sub-0379_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0379/anat/sub-0379_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0111/anat/sub-0111_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0111/anat/sub-0111_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0150/anat/sub-0150_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0150/anat/sub-0150_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0055/anat/sub-0055_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0055/anat/sub-0055_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0064/anat/sub-0064_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0064/anat/sub-0064_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0467/anat/sub-0467_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0467/anat/sub-0467_MR_label-body_dseg.nii.gz"
+        },
+        {
             "IMAGE": "fullbody-totalsegmentator-mri/sub-0129/anat/sub-0129_MR.nii.gz",
             "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0129/anat/sub-0129_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0329/anat/sub-0329_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0329/anat/sub-0329_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0543/anat/sub-0543_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0543/anat/sub-0543_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0287/anat/sub-0287_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0287/anat/sub-0287_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0112/anat/sub-0112_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0112/anat/sub-0112_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0175/anat/sub-0175_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0175/anat/sub-0175_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0002/anat/sub-0002_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0002/anat/sub-0002_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0242/anat/sub-0242_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0242/anat/sub-0242_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0483/anat/sub-0483_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0483/anat/sub-0483_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0448/anat/sub-0448_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0448/anat/sub-0448_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0047/anat/sub-0047_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0047/anat/sub-0047_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0084/anat/sub-0084_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0084/anat/sub-0084_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0082/anat/sub-0082_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0082/anat/sub-0082_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0484/anat/sub-0484_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0484/anat/sub-0484_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0388/anat/sub-0388_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0388/anat/sub-0388_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0049/anat/sub-0049_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0049/anat/sub-0049_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0218/anat/sub-0218_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0218/anat/sub-0218_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0158/anat/sub-0158_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0158/anat/sub-0158_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0138/anat/sub-0138_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0138/anat/sub-0138_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0211/anat/sub-0211_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0211/anat/sub-0211_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0556/anat/sub-0556_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0556/anat/sub-0556_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0341/anat/sub-0341_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0341/anat/sub-0341_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0127/anat/sub-0127_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0127/anat/sub-0127_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0193/anat/sub-0193_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0193/anat/sub-0193_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0296/anat/sub-0296_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0296/anat/sub-0296_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0246/anat/sub-0246_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0246/anat/sub-0246_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0325/anat/sub-0325_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0325/anat/sub-0325_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0018/anat/sub-0018_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0018/anat/sub-0018_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0366/anat/sub-0366_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0366/anat/sub-0366_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0258/anat/sub-0258_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0258/anat/sub-0258_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0541/anat/sub-0541_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0541/anat/sub-0541_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0279/anat/sub-0279_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0279/anat/sub-0279_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0034/anat/sub-0034_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0034/anat/sub-0034_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0307/anat/sub-0307_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0307/anat/sub-0307_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0509/anat/sub-0509_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0509/anat/sub-0509_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0589/anat/sub-0589_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0589/anat/sub-0589_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0328/anat/sub-0328_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0328/anat/sub-0328_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0473/anat/sub-0473_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0473/anat/sub-0473_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0415/anat/sub-0415_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0415/anat/sub-0415_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0533/anat/sub-0533_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0533/anat/sub-0533_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0199/anat/sub-0199_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0199/anat/sub-0199_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0241/anat/sub-0241_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0241/anat/sub-0241_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0060/anat/sub-0060_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0060/anat/sub-0060_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0067/anat/sub-0067_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0067/anat/sub-0067_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0520/anat/sub-0520_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0520/anat/sub-0520_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0513/anat/sub-0513_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0513/anat/sub-0513_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0486/anat/sub-0486_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0486/anat/sub-0486_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0445/anat/sub-0445_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0445/anat/sub-0445_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0536/anat/sub-0536_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0536/anat/sub-0536_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0616/anat/sub-0616_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0616/anat/sub-0616_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0226/anat/sub-0226_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0226/anat/sub-0226_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0521/anat/sub-0521_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0521/anat/sub-0521_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0555/anat/sub-0555_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0555/anat/sub-0555_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0169/anat/sub-0169_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0169/anat/sub-0169_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0554/anat/sub-0554_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0554/anat/sub-0554_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0198/anat/sub-0198_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0198/anat/sub-0198_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0206/anat/sub-0206_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0206/anat/sub-0206_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0538/anat/sub-0538_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0538/anat/sub-0538_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0271/anat/sub-0271_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0271/anat/sub-0271_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0124/anat/sub-0124_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0124/anat/sub-0124_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0207/anat/sub-0207_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0207/anat/sub-0207_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0599/anat/sub-0599_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0599/anat/sub-0599_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0159/anat/sub-0159_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0159/anat/sub-0159_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0220/anat/sub-0220_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0220/anat/sub-0220_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0283/anat/sub-0283_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0283/anat/sub-0283_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0033/anat/sub-0033_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0033/anat/sub-0033_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0383/anat/sub-0383_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0383/anat/sub-0383_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0290/anat/sub-0290_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0290/anat/sub-0290_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0025/anat/sub-0025_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0025/anat/sub-0025_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0345/anat/sub-0345_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0345/anat/sub-0345_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0156/anat/sub-0156_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0156/anat/sub-0156_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0596/anat/sub-0596_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0596/anat/sub-0596_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0319/anat/sub-0319_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0319/anat/sub-0319_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0090/anat/sub-0090_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0090/anat/sub-0090_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0135/anat/sub-0135_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0135/anat/sub-0135_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0239/anat/sub-0239_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0239/anat/sub-0239_MR_label-body_dseg.nii.gz"
+        },
+        {
+            "IMAGE": "fullbody-totalsegmentator-mri/sub-0414/anat/sub-0414_MR.nii.gz",
+            "LABEL": "fullbody-totalsegmentator-mri/derivatives/labels/sub-0414/anat/sub-0414_MR_label-body_dseg.nii.gz"
         }
     ]
 }
