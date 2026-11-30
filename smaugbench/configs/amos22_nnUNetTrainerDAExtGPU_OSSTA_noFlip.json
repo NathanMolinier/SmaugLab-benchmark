@@ -1,9 +1,9 @@
 {
   "steps": {
-    "download": false,
-    "prepare": false,
-    "train": true,
-    "inference": true
+    "download": true,
+    "prepare": true,
+    "train": false,
+    "inference": false
   },
 
   "data_json": "amos22",
