@@ -157,18 +157,18 @@ smaugbench_resample_image -i "$LABELS_TRAIN_DIR" -o "$LABELS_TRAIN_DIR" -res $RE
 echo "Create dataset.json file for nnUNet"
 smaugbench_dataset_json_nnunet -i "$data_json" -o "$nnUNet_raw"/$SRC_DATASET/dataset.json -r
 
-### nnUNet Plan and Preprocess
-export nnUNet_def_n_proc=$JOBSNN
-export nnUNet_n_proc_DA=$JOBSNN
-export nnUNet_raw="$SMAUGBENCH_DATA"/nnUNet/raw
-export nnUNet_preprocessed="$SMAUGBENCH_DATA"/nnUNet/preprocessed
-export nnUNet_results="$SMAUGBENCH_DATA"/nnUNet/results
+# ### nnUNet Plan and Preprocess
+# export nnUNet_def_n_proc=$JOBSNN
+# export nnUNet_n_proc_DA=$JOBSNN
+# export nnUNet_raw="$SMAUGBENCH_DATA"/nnUNet/raw
+# export nnUNet_preprocessed="$SMAUGBENCH_DATA"/nnUNet/preprocessed
+# export nnUNet_results="$SMAUGBENCH_DATA"/nnUNet/results
 
-echo "Run nnUNet plan and preprocess"
-nnUNetv2_plan_and_preprocess -d $DATASET_ID -pl $nnUNetPlanner -overwrite_plans_name $nnUNetPlans -c $configuration -np $JOBSNN --verify_dataset_integrity
+# echo "Run nnUNet plan and preprocess"
+# nnUNetv2_plan_and_preprocess -d $DATASET_ID -pl $nnUNetPlanner -overwrite_plans_name $nnUNetPlans -c $configuration -np $JOBSNN --verify_dataset_integrity
 
-# Overwrite nnUNet splits_final.json
-smaugbench_create_splits_nnunet -i "$data_json" -o "$nnUNet_preprocessed"/$SRC_DATASET/splits_final.json -r
+# # Overwrite nnUNet splits_final.json
+# smaugbench_create_splits_nnunet -i "$data_json" -o "$nnUNet_preprocessed"/$SRC_DATASET/splits_final.json -r
 
 # Move back
 cd "$CURR_DIR"
