@@ -86,6 +86,9 @@ export nnUNet_raw="$SMAUGBENCH_DATA"/nnUNet/raw
 export nnUNet_preprocessed="$SMAUGBENCH_DATA"/nnUNet/preprocessed
 export nnUNet_results=${nnUNet_results:-"$SMAUGBENCH_DATA"/nnUNet/results}
 
+# Make the custom trainers stored in smaugbench/trainers visible to nnUNet (searched after the built-in ones)
+export nnUNet_extTrainer="$SMAUGBENCH/smaugbench/trainers${nnUNet_extTrainer:+:$nnUNet_extTrainer}"
+
 # Copy smauglab trainer to nnunet folder
 if [[ "$nnUNetTrainer" == nnUNetTrainerDAExt* ]]; then
     smauglab_add_nnunettrainer -t nnUNetTrainerDAExt --overwrite
@@ -96,6 +99,7 @@ echo "Running with the following parameters:"
 echo "nnUNet_raw=${nnUNet_raw}"
 echo "nnUNet_preprocessed=${nnUNet_preprocessed}"
 echo "nnUNet_results=${nnUNet_results}"
+echo "nnUNet_extTrainer=${nnUNet_extTrainer}"
 echo "nnUNetTrainer=${nnUNetTrainer}"
 echo "nnUNetPlanner=${nnUNetPlanner}"
 echo "nnUNetPlans=${nnUNetPlans}"

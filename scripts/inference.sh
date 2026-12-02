@@ -155,6 +155,8 @@ fi
 # Pre-compute the nnUNet paths so we can tell up-front whether predictions
 # already exist and skip both data preparation and model inference accordingly.
 export nnUNet_results="$SMAUGBENCH_DATA"/nnUNet/results/"$NNUNET_FOLDER_NAME"
+# Make the custom trainers stored in smaugbench/trainers visible to nnUNet (searched after the built-in ones)
+export nnUNet_extTrainer="$SMAUGBENCH/smaugbench/trainers${nnUNet_extTrainer:+:$nnUNet_extTrainer}"
 FOLD_DIR="$nnUNet_results/Dataset${DATASET_ID}_${DATASET_NAME}/${NNUNET_TRAINER}__${NNUNET_PLANS}__${CONFIGURATION}/fold_0"
 
 has_predictions() {

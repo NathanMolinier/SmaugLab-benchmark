@@ -156,6 +156,8 @@ DAExt trainers (`nnUNetTrainerDAExt…`) from [SmaugLab](https://github.com/neur
 | 4 / 5 | `nnUNetPlans` | `nnUNetPlans` | The nnUNet plans to use |
 | 5 / 6 | `configuration` | `3d_fullres` | The nnUNet configuration to use |
 
+**Custom trainers.** Any trainer class defined in a `.py` file under `smaugbench/trainers/` can be passed by class name (e.g. `nnUNetTrainerDAExtDiceTopK10Loss`). `train.sh` and `inference.sh` prepend that folder to the `nnUNet_extTrainer` environment variable, which nnU-Net searches after its built-in trainers. This needs an nnU-Net version that supports `nnUNet_extTrainer`. Trainers whose name starts with `nnUNetTrainerDAExt` still take the DAExt config JSON as arg 3.
+
 **Examples**
 
 ```bash
