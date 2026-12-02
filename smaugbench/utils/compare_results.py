@@ -9,6 +9,7 @@ script produces:
   * comparison_<metric>.csv                -- pivot rows=model, columns=label
   * comparison_summary_by_modality.csv     -- mean / std / count per (model, modality, label, metric)
   * comparison_<metric>_by_modality.csv    -- pivot rows=model, columns=modality (aggregated over labels)
+  * metrics_<model>.csv                    -- raw copy of each model's metrics.csv
 
 Modality is parsed from the reference filename token between the last `_` and
 `.nii.gz`, e.g. `sub-amos0021_CT.nii.gz` -> `CT`.
@@ -16,6 +17,7 @@ Modality is parsed from the reference filename token between the last `_` and
 
 import argparse
 import os
+import shutil
 import textwrap
 from pathlib import Path
 
@@ -45,6 +47,11 @@ def main():
         help='nnUNet dataset ID, e.g. 501.',
     )
     parser.add_argument(
+        '-n', '--dataset-name', type=str, default=None,
+        help='Disambiguate when multiple Dataset<ID>_* folders exist. Accepts the full folder '
+             'name (e.g. Dataset501_OSSTA) or just the suffix after the underscore (e.g. OSSTA).',
+    )
+    parser.add_argument(
         '-i', '--inference-dir', type=Path, default=None,
         help='Root inference folder. Defaults to $SMAUGBENCH_DATA/inference.',
     )
@@ -66,15 +73,29 @@ def main():
         raise FileNotFoundError(
             f'No dataset folder matching Dataset{args.dataset_id}_* under {inference_dir}.'
         )
-    if len(dataset_folders) > 1:
-        print(f'Warning: multiple dataset folders match Dataset{args.dataset_id}_*; '
-              f'using {dataset_folders[0].name}.')
-    dataset_dir = dataset_folders[0]
+    if args.dataset_name:
+        full_name = (args.dataset_name if args.dataset_name.startswith(f'Dataset{args.dataset_id}_')
+                     else f'Dataset{args.dataset_id}_{args.dataset_name}')
+        matched = [f for f in dataset_folders if f.name == full_name]
+        if not matched:
+            available = ', '.join(f.name for f in dataset_folders)
+            raise FileNotFoundError(
+                f'No dataset folder named {full_name} under {inference_dir}. Available: {available}.'
+            )
+        dataset_dir = matched[0]
+    else:
+        if len(dataset_folders) > 1:
+            available = ', '.join(f.name for f in dataset_folders)
+            raise ValueError(
+                f'Multiple dataset folders match Dataset{args.dataset_id}_*: {available}. '
+                f'Specify one with -n/--dataset-name.'
+            )
+        dataset_dir = dataset_folders[0]
 
     output_dir = args.output_dir if args.output_dir else dataset_dir / 'comparison'
     output_dir.mkdir(parents=True, exist_ok=True)
 
-    long_df = _load_all_metrics(dataset_dir)
+    long_df = _load_all_metrics(dataset_dir, output_dir)
     long_df.insert(1, 'modality', long_df['reference'].map(_extract_modality))
     metric_cols = _select_metric_columns(long_df, args.metrics)
 
@@ -120,7 +141,7 @@ def _resolve_inference_dir(inference_dir_arg):
     return Path(data_root) / 'inference'
 
 
-def _load_all_metrics(dataset_dir):
+def _load_all_metrics(dataset_dir, output_dir):
     frames = []
     prefix = 'metrics_'
     for folder in sorted(p for p in dataset_dir.glob('metrics*') if p.is_dir()):
@@ -129,6 +150,9 @@ def _load_all_metrics(dataset_dir):
             print(f'Skipping {folder.name}: no metrics.csv')
             continue
         model_name = folder.name[len(prefix):] if folder.name.startswith(prefix) else folder.name
+        copy_out = output_dir / f'metrics_{model_name}.csv'
+        shutil.copy2(csv_path, copy_out)
+        print(f'Copied {csv_path} -> {copy_out}')
         df = pd.read_csv(csv_path)
         df.insert(0, 'model', model_name)
         frames.append(df)

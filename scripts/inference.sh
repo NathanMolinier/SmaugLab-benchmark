@@ -86,24 +86,16 @@ NNUNET_FOLDER_NAME=$(jreq  '.nnunet_folder_name' )
 # Inference parameters
 ALL_WEIGHTS=$(jopt '.inference_all_weights' false)
 DO_PREPROCESSING=$(jopt '.inference_do_preprocessing' true)
+SUPPLEMENTARY_KEY=$(jopt '.inference_supplementary_key' '""')
 
 # Preprocessing parameters
 ORIENTATION=$(jopt '.orientation' '"RPI"')
 RESOLUTION=$(jopt  '.resolution'  '"1x1x1"')
 
-# Get memory in GB and number of CPUs
-if [[ "$OSTYPE" == "linux-gnu"* ]]; then
-    # Linux: /proc/meminfo
-    MEMGB=$(awk '/MemTotal/ {print int($2/1024/1024)}' /proc/meminfo)
-    CORES=$(lscpu -p | egrep -v '^#' | wc -l)
-elif [[ "$OSTYPE" == "darwin"* ]]; then
-    # MacOS: sysctl -n hw.memsize
-    MEMGB=$(sysctl -n hw.memsize | awk '{print int($1/1024/1024/1024)}')
-    CORES=$(sysctl -n hw.ncpu)
-else
-    echo "Error: Unsupported OS type: $OSTYPE"
-    exit 1
-fi
+# Get memory in GB and number of CPUs available to this process. On partitioned machines (e.g. systemd
+# slices), only the resources of the slot are counted, not the whole machine.
+# Can be forced with SMAUGBENCH_MAX_CPUS and SMAUGBENCH_MAX_MEMORY (e.g. 120G).
+read CORES MEMGB < <(python3 -m smaugbench.utils.resources)
 
 # Set the number of jobs
 JOBS=${SMAUGBENCH_JOBS:-$CORES}
@@ -148,8 +140,8 @@ fi
 
 SRC_DATASET=Dataset${DATASET_ID}_${DATASET_NAME}
 inference_dir="$SMAUGBENCH_DATA"/inference
-IMAGES_DIR="$inference_dir"/"$SRC_DATASET"/images
-LABELS_DIR="$inference_dir"/"$SRC_DATASET"/labels
+IMAGES_DIR="${inference_dir}/${SRC_DATASET}${SUPPLEMENTARY_KEY}/images"
+LABELS_DIR="${inference_dir}/${SRC_DATASET}${SUPPLEMENTARY_KEY}/labels"
 
 # Auto-enable images-only when the first TESTING entry has no LABEL
 if [ "$IMAGES_ONLY" != "true" ]; then
@@ -160,7 +152,47 @@ if [ "$IMAGES_ONLY" != "true" ]; then
     fi
 fi
 
-if [ "$DO_PREPROCESSING" = "true" ] || [ ! -d "$inference_dir" ]; then
+# Pre-compute the nnUNet paths so we can tell up-front whether predictions
+# already exist and skip both data preparation and model inference accordingly.
+export nnUNet_results="$SMAUGBENCH_DATA"/nnUNet/results/"$NNUNET_FOLDER_NAME"
+FOLD_DIR="$nnUNet_results/Dataset${DATASET_ID}_${DATASET_NAME}/${NNUNET_TRAINER}__${NNUNET_PLANS}__${CONFIGURATION}/fold_0"
+
+has_predictions() {
+    local dir="$1"
+    [ -d "$dir" ] && compgen -G "$dir/*.nii.gz" > /dev/null
+}
+
+# Build the list of prediction directories we would need, and record which ones
+# are still missing their nnUNet outputs.
+PRED_DIRS=()
+MISSING_PRED_DIRS=()
+if [ "$ALL_WEIGHTS" = "true" ]; then
+    weight_folder="$nnUNet_results/$SRC_DATASET/${NNUNET_TRAINER}__${NNUNET_PLANS}__${CONFIGURATION}/fold_${FOLD}"
+    shopt -s nullglob
+    weights=("$weight_folder"/*.pth)
+    shopt -u nullglob
+    for weight in "${weights[@]}"; do
+        weight_file=$(basename "$weight")
+        weight_name="${weight_file%.pth}"
+        d="${inference_dir}/${SRC_DATASET}${SUPPLEMENTARY_KEY}/prediction_${NNUNET_FOLDER_NAME}${SUPPLEMENTARY_KEY}_${weight_name}"
+        PRED_DIRS+=("$d")
+        if ! has_predictions "$d"; then
+            MISSING_PRED_DIRS+=("$d")
+        fi
+    done
+else
+    d="${inference_dir}/${SRC_DATASET}${SUPPLEMENTARY_KEY}/prediction_${NNUNET_FOLDER_NAME}${SUPPLEMENTARY_KEY}"
+    PRED_DIRS+=("$d")
+    if ! has_predictions "$d"; then
+        MISSING_PRED_DIRS+=("$d")
+    fi
+fi
+
+if [ ${#PRED_DIRS[@]} -gt 0 ] && [ ${#MISSING_PRED_DIRS[@]} -eq 0 ]; then
+    echo "Predictions already exist for every target in ${inference_dir}/${SRC_DATASET}${SUPPLEMENTARY_KEY} — skipping data preparation and model inference."
+fi
+
+if [ ${#MISSING_PRED_DIRS[@]} -gt 0 ] && { [ "$DO_PREPROCESSING" = "true" ] || [ ! -d "${inference_dir}/${SRC_DATASET}${SUPPLEMENTARY_KEY}/images" ]; }; then
     echo "Preprocess inference data"
 
     # Set the paths to the inference data folder
@@ -226,10 +258,11 @@ if [ "$DO_PREPROCESSING" = "true" ] || [ ! -d "$inference_dir" ]; then
     cd "$CURR_DIR"
 fi
 
-# Run model inference
-export nnUNet_results="$SMAUGBENCH_DATA"/nnUNet/results/"$NNUNET_FOLDER_NAME"
-FOLD_DIR="$nnUNet_results/Dataset${DATASET_ID}_${DATASET_NAME}/${NNUNET_TRAINER}__${NNUNET_PLANS}__${CONFIGURATION}/fold_0"
-JOBSMEASURE=$(( JOBS < $((MEMGB / 8)) ? JOBS : $((MEMGB / 8)) ))
+# Run model inference (nnUNet_results and FOLD_DIR were set earlier).
+# Metrics computation is memory-heavy per worker (two 3D volumes + distance
+# transforms + connected components). smaugbench_compute_pairwise_measurements
+# reduces this number if needed, based on the image sizes and the available memory.
+JOBSMEASURE=${SMAUGBENCH_JOBSMEASURE:-$JOBS}
 
 run_metrics() {
     local pred_dir="$1"
@@ -254,21 +287,29 @@ if [ "$ALL_WEIGHTS" = "true" ]; then
     for weight in "${weights[@]}"; do
         weight_file=$(basename "$weight")
         weight_name="${weight_file%.pth}"
-        echo "Running inference for weight: $weight_file"
-        PRED_DIR="$inference_dir/$SRC_DATASET/prediction_${NNUNET_FOLDER_NAME}_${weight_name}"
-        nnUNetv2_predict -i "$IMAGES_DIR" -o "$PRED_DIR" -d "$DATASET_ID" -tr "$NNUNET_TRAINER" -p "$NNUNET_PLANS" -c "$CONFIGURATION" -f "$FOLD" -device $DEVICE -chk "$weight_file"
+        PRED_DIR="${inference_dir}/${SRC_DATASET}${SUPPLEMENTARY_KEY}/prediction_${NNUNET_FOLDER_NAME}${SUPPLEMENTARY_KEY}_${weight_name}"
+        if has_predictions "$PRED_DIR"; then
+            echo "Predictions already exist in $PRED_DIR — skipping nnUNetv2_predict for weight: $weight_file"
+        else
+            echo "Running inference for weight: $weight_file"
+            nnUNetv2_predict -i "$IMAGES_DIR" -o "$PRED_DIR" -d "$DATASET_ID" -tr "$NNUNET_TRAINER" -p "$NNUNET_PLANS" -c "$CONFIGURATION" -f "$FOLD" -device $DEVICE -chk "$weight_file"
+        fi
         if [ "$IMAGES_ONLY" != "true" ]; then
-            METRICS_DIR="$inference_dir/$SRC_DATASET/metrics_${NNUNET_FOLDER_NAME}_${weight_name}"
+            METRICS_DIR="${inference_dir}/${SRC_DATASET}${SUPPLEMENTARY_KEY}/metrics_${NNUNET_FOLDER_NAME}${SUPPLEMENTARY_KEY}_${weight_name}"
             run_metrics "$PRED_DIR" "$METRICS_DIR"
         fi
     done
 else
-    echo "Running inference for the best model in $nnUNet_results"
     weight_name="checkpoint_best.pth"
-    PRED_DIR="$inference_dir/$SRC_DATASET/prediction_$NNUNET_FOLDER_NAME"
-    nnUNetv2_predict -i "$IMAGES_DIR" -o "$PRED_DIR" -d "$DATASET_ID" -tr "$NNUNET_TRAINER" -p "$NNUNET_PLANS" -c "$CONFIGURATION" -f "$FOLD" -device $DEVICE -chk "$weight_name"
+    PRED_DIR="${inference_dir}/${SRC_DATASET}${SUPPLEMENTARY_KEY}/prediction_${NNUNET_FOLDER_NAME}${SUPPLEMENTARY_KEY}"
+    if has_predictions "$PRED_DIR"; then
+        echo "Predictions already exist in $PRED_DIR — skipping nnUNetv2_predict"
+    else
+        echo "Running inference for the best model in $nnUNet_results"
+        nnUNetv2_predict -i "$IMAGES_DIR" -o "$PRED_DIR" -d "$DATASET_ID" -tr "$NNUNET_TRAINER" -p "$NNUNET_PLANS" -c "$CONFIGURATION" -f "$FOLD" -device $DEVICE -chk "$weight_name"
+    fi
     if [ "$IMAGES_ONLY" != "true" ]; then
-        METRICS_DIR="$inference_dir/$SRC_DATASET/metrics_$NNUNET_FOLDER_NAME"
+        METRICS_DIR="${inference_dir}/${SRC_DATASET}${SUPPLEMENTARY_KEY}/metrics_${NNUNET_FOLDER_NAME}${SUPPLEMENTARY_KEY}"
         run_metrics "$PRED_DIR" "$METRICS_DIR"
     fi
 fi

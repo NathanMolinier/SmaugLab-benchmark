@@ -109,7 +109,7 @@ echo ""
 # Start training
 echo "Start training"
 if [[ "$nnUNetTrainer" == nnUNetTrainerDAExt* ]]; then
-    SMAUGLAB_PARAMS_GPU_JSON=$(realpath $nnUNetTrainer_config) nnUNetv2_train $DATASET_ID $configuration $FOLD -tr $nnUNetTrainer -p $nnUNetPlans --c -device $DEVICE
+    SMAUGLAB_PARAMS_JSON=$(realpath $nnUNetTrainer_config) nnUNetv2_train $DATASET_ID $configuration $FOLD -tr $nnUNetTrainer -p $nnUNetPlans --c -device $DEVICE
 else
     nnUNetv2_train $DATASET_ID $configuration $FOLD -tr $nnUNetTrainer -p $nnUNetPlans --c -device $DEVICE
 fi
