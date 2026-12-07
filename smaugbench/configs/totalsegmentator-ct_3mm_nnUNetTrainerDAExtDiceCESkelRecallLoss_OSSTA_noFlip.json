@@ -1,6 +1,6 @@
 {
   "steps": {
-    "download": false,
+    "download": true,
     "prepare": true,
     "train": true,
     "inference": true
