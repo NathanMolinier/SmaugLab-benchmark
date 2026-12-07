@@ -170,5 +170,10 @@ nnUNetv2_plan_and_preprocess -d $DATASET_ID -pl $nnUNetPlanner -overwrite_plans_
 # Overwrite nnUNet splits_final.json
 smaugbench_create_splits_nnunet -i "$data_json" -o "$nnUNet_preprocessed"/$SRC_DATASET/splits_final.json -r
 
+# Gather statistics on the structures of the training and validation data, on the preprocessed data seen by the network
+echo "Compute statistics of the training and validation data"
+smaugbench_dataset_stats -i "$data_json" -d "$nnUNet_preprocessed"/$SRC_DATASET -p $nnUNetPlans -c $configuration \
+    -o "$nnUNet_preprocessed"/$SRC_DATASET/dataset_statistics.json -r -w $JOBSNN
+
 # Move back
 cd "$CURR_DIR"

@@ -57,6 +57,7 @@ smaugbench_compute_pairwise_measurements = "smaugbench.utils.compute_pairwise_me
 smaugbench_compare_results = "smaugbench.utils.compare_results:main"
 smaugbench_available_resources = "smaugbench.utils.resources:main"
 smaugbench_compare_intensities = "smaugbench.utils.compare_intensities:main"
+smaugbench_dataset_stats = "smaugbench.utils.compute_dataset_stats:main"
 
 [build-system]
 requires = ["poetry-core>=1.0.0", "poetry-dynamic-versioning>=1.0.0,<2.0.0"]
