@@ -815,6 +815,12 @@ def resample_nib(image, new_size=None, new_size_type=None, image_dest=None, inte
         # Copy over the TR parameter from original 4D image (otherwise it will be incorrectly set to 1)
         img_r.header.set_zooms(list(img_r.header.get_zooms()[0:3]) + [img.header.get_zooms()[3]])
 
+    # nibabel only writes the sform (code 2) and leaves qform_code=0. If the source affine is slightly
+    # non-orthogonal (float precision, common in TotalSegmentator CTs), ITK/SimpleITK rejects the sform and, with
+    # no valid qform to fall back on, fails with "ITK only supports orthonormal direction cosines". Writing the
+    # qform (nibabel stores the closest orthonormal rotation as a quaternion) gives ITK a valid fallback.
+    img_r.set_qform(img_r.affine, code=int(img_r.header['sform_code']) or 2)
+
     # preserve the codes from the original image, which will otherwise get overwritten with 0/2
     if preserve_codes:
         img_r.header['qform_code'] = img.header['qform_code']
